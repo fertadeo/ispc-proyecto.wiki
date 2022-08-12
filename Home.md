@@ -1,0 +1,1 @@
+Retrospectiva del trabajo grupal:
